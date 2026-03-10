@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>조수민 | 웹 명함</title>
+    <meta
+      name="description"
+      content="조수민(국립공주대학교 지리학과)의 웹 명함 — 이메일/전화/소개"
+    />
+    <link rel="preload" href="./KakaoTalk_20250407_215121705.jpg" as="image" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="bg" aria-hidden="true"></div>
+
+    <main class="wrap">
+      <header class="topbar">
+        <div class="brand" aria-label="웹 명함">
+          <span class="dot"></span>
+          <span>Web Card</span>
+        </div>
+        <button id="themeBtn" class="iconBtn" type="button" aria-label="테마 전환">
+          <span class="icon" aria-hidden="true">◐</span>
+        </button>
+      </header>
+
+      <section class="card" aria-label="조수민 웹 명함">
+        <div class="cardHeader">
+          <div class="avatarWrap">
+            <img
+              class="avatar"
+              src="./KakaoTalk_20250407_215121705.jpg?v=1"
+              alt="조수민 프로필 사진"
+              loading="eager"
+              decoding="async"
+            />
+            <span class="ring" aria-hidden="true"></span>
+          </div>
+
+          <div class="title">
+            <h1 class="name">조수민</h1>
+            <p class="role">국립공주대학교 지리학과</p>
+            <p class="tagline">공간 데이터를 읽고, 사람을 이해하는 지리학도</p>
+          </div>
+        </div>
+
+        <div class="actions" aria-label="빠른 작업">
+          <button class="pill" type="button" data-action="copy" data-value="sumin9571@naver.com">
+            이메일 복사
+          </button>
+          <button class="pill" type="button" data-action="copy" data-value="010-6217-9571">
+            전화번호 복사
+          </button>
+          <button class="pill primary" type="button" id="saveVcardBtn">연락처 저장(vCard)</button>
+        </div>
+
+        <dl class="info" aria-label="연락처 정보">
+          <div class="row">
+            <dt>이메일</dt>
+            <dd>
+              <a class="link" href="mailto:sumin9571@naver.com">sumin9571@naver.com</a>
+            </dd>
+          </div>
+          <div class="row">
+            <dt>전화</dt>
+            <dd>
+              <a class="link" href="tel:+821062179571">010-6217-9571</a>
+            </dd>
+          </div>
+        </dl>
+
+        <footer class="cardFooter">
+          <small class="hint">버튼을 누르면 복사되며, vCard로 연락처 저장도 가능합니다.</small>
+          <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+        </footer>
+      </section>
+
+      <p class="footnote">
+        로컬 파일로 열어도 동작합니다. 배포하려면 이 폴더를 그대로 업로드하세요.
+      </p>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
